@@ -16,8 +16,15 @@ Connect to a tptmp server
 ip: string, ip or hostname of server  
 port: numerical value, port to connect to on server  
 nick: string, username used to connect to the server  
-*WARNING ABUSING THIS SETTING (IMPERSONATING SOMEONE, ETC.) MAY RESULT IN BLACKLISTING OF YOUR IP*  
+*WARNING: ABUSING THIS SETTING (IMPERSONATING SOMEONE, ETC.) MAY RESULT IN BLACKLISTING OF YOUR IP*  
   
 ``local function disconnected(reason)``  
 Disconnect from the server  
 reason: string, reason to be displayed to the user in red  
+  
+``local function shift(s)``  
+Shifts a key on the keyboard given by s, used for typing capitals  
+  
+``local function altgr(s)``  
+Returns the key after modification by the altgr key present on some keyboards, used for typing special characters  
+  
